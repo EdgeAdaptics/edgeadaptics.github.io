@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edgeadaptics.github.io/sitemap.xml
+Sitemap: https://edgeadaptics.github.io/mana-spaces/sitemap.xml
