@@ -240,6 +240,9 @@ h2.small { font-size: 26px; margin-top: 44px; }
 }
 .project.more p { color: var(--muted); max-width: 520px; margin: 0; }
 .project.more .actions { margin-top: 20px; }
+.project.more .lab { list-style: none; margin: 16px 0; padding: 0; display: grid; gap: 8px; color: var(--muted); max-width: 640px; }
+.project.more .lab b { color: var(--text); margin-right: 6px; }
+.project.more .tag.early { align-self: flex-start; }
 @media (max-width: 1000px) { .project.more { grid-column: span 2; } }
 @media (max-width: 640px) { .project.more { grid-column: span 1; } }
 @media (max-width: 640px) {

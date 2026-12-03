@@ -35,11 +35,10 @@ Now in private alpha.
 | --- | --- |
 | [oneEdge](https://github.com/EdgeAdaptics/oneEdge) | Industrial edge gateway blueprint: OPC UA and MQTT telemetry, on-site analytics, predictive maintenance. |
 | [LACE](https://github.com/EdgeAdaptics/lace-ai-sdlc) | Deterministic architecture guardrails, checked in the editor and in CI. |
-| [AEIR](https://github.com/EdgeAdaptics/Adaptive-Edge-Intelligence-Runtime-AEIR-) | A lightweight runtime for devices that keep learning after deployment. |
-| [EdgeScope](https://github.com/EdgeAdaptics/EdgeScope) | Discover, diagnose and connect to edge devices over SSH, Bluetooth LE and Wi-Fi. |
-| [easyCast](https://github.com/EdgeAdaptics/easyCast) | Cast media from your computer to a Chromecast on your home network. |
-| [BingoMate](https://github.com/EdgeAdaptics/BingoMate) | A desktop companion designed to run privately on your own computer. |
-| [Nano 33 Sensor Fusion](https://github.com/EdgeAdaptics/ArduinoNano_33BLE_SENSE_SensorFusion) | Sensor fusion on the Arduino Nano 33 BLE Sense. |
+
+In the lab, published once ready to use: AEIR (a learning runtime for edge devices),
+EdgeScope (an edge device toolkit), easyCast (casting to a Chromecast at home) and sensor
+fusion on the Arduino Nano 33 BLE Sense.
 
 ## About this site
 
